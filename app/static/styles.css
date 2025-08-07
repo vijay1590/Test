@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; margin: 0; background: #0b0f12; color: #dbe3ea; }
+header { padding: 16px 24px; background: #11161b; border-bottom: 1px solid #1e2a33; }
+main { padding: 24px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+section { background: #0f1419; border: 1px solid #1b2730; border-radius: 10px; padding: 16px; }
+h1, h2 { margin: 0 0 12px; }
+form { display: flex; gap: 8px; margin-bottom: 12px; }
+input, select, button { padding: 8px 10px; border-radius: 8px; border: 1px solid #2b3a44; background: #0a0f13; color: #dbe3ea; }
+button { background: #1d6adf; border-color: #1d6adf; cursor: pointer; }
+button:hover { filter: brightness(1.1); }
+.device-card { border: 1px solid #24333d; border-radius: 8px; padding: 10px; margin-bottom: 8px; background: #0c1116; }
+.device-header { display: flex; align-items: center; gap: 8px; font-weight: 600; }
+.device-header code { opacity: 0.6; }
+.device-state { opacity: 0.8; margin: 6px 0 8px; }
+#event-log { min-height: 200px; max-height: 400px; overflow: auto; background: #0a0e12; border: 1px solid #1e2a33; border-radius: 8px; padding: 8px; }
+@media (max-width: 900px) { main { grid-template-columns: 1fr; } }
