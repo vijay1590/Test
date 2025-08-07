@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IoT Automation</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>IoT Automation</h1>
+  </header>
+
+  <main>
+    <section id="devices">
+      <h2>Devices</h2>
+      <form id="add-device-form">
+        <input id="device-name" placeholder="Name" required />
+        <input id="device-type" placeholder="Type (e.g., switch, sensor)" required />
+        <button type="submit">Add Device</button>
+      </form>
+      <div id="device-list"></div>
+    </section>
+
+    <section id="rules">
+      <h2>Rules</h2>
+      <form id="add-rule-form">
+        <div class="row">
+          <strong>When</strong>
+          <input id="when-device-id" placeholder="device_id" required />
+          <input id="when-key" placeholder="key" required />
+          <select id="when-op">
+            <option>==</option>
+            <option>!=</option>
+            <option>&gt;</option>
+            <option>&lt;</option>
+            <option>&gt;=</option>
+            <option>&lt;=</option>
+          </select>
+          <input id="when-value" placeholder="value" required />
+        </div>
+        <div class="row">
+          <strong>Then</strong>
+          <input id="then-device-id" placeholder="device_id" required />
+          <input id="then-key" placeholder="key" required />
+          <input id="then-value" placeholder="value" required />
+        </div>
+        <button type="submit">Add Rule</button>
+      </form>
+      <div id="rule-list"></div>
+    </section>
+
+    <section id="events">
+      <h2>Events</h2>
+      <pre id="event-log"></pre>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
